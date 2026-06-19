@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Luxury Beauty</title>
+
+<link rel="stylesheet" href="trrua.css">
+
+</head>
+<body>
+
+<header>
+    <div class="logo">LUXURY BEAUTY</div>
+
+    <nav>
+        <ul>
+            <li><a href="#home">Trang Chủ</a></li>
+            <li><a href="#about">Giới Thiệu</a></li>
+            <li><a href="#services">Dịch Vụ</a></li>
+            <li><a href="#gallery">Thư Viện</a></li>
+            <li><a href="#price">Bảng Giá</a></li>
+            <li><a href="#contact">Liên Hệ</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+    <div class="overlay"></div>
+
+    <div class="hero-content">
+        <h1>Chào Mừng Đến Với Luxury Beauty</h1>
+        <p>Không gian làm đẹp đẳng cấp</p>
+        <a href="#services" class="btn">Khám Phá Ngay</a>
+    </div>
+</section>
+
+<section id="about" class="section">
+    <h2>Giới Thiệu</h2>
+
+    <div class="about-box">
+        <img src="https://images.unsplash.com/photo-1521590832167-7bcbfaa6381f">
+
+        <div>
+            <h3>Chúng Tôi Là Ai?</h3>
+
+            <p>
+                Luxury Beauty cung cấp dịch vụ chăm sóc sắc đẹp
+                chuyên nghiệp với đội ngũ nhiều năm kinh nghiệm.
+            </p>
+        </div>
+    </div>
+</section>
+
+<section id="services" class="section">
+    <h2>Dịch Vụ</h2>
+
+    <div class="grid">
+
+        <div class="card">
+            <h3>💇 Cắt Tóc</h3>
+            <p>Tạo kiểu hiện đại.</p>
+        </div>
+
+        <div class="card">
+            <h3>🎨 Nhuộm Tóc</h3>
+            <p>Màu sắc cao cấp.</p>
+        </div>
+
+        <div class="card">
+            <h3>💅 Nail</h3>
+            <p>Thiết kế theo yêu cầu.</p>
+        </div>
+
+        <div class="card">
+            <h3>💆 Spa</h3>
+            <p>Massage thư giãn.</p>
+        </div>
+
+    </div>
+</section>
+
+<section id="gallery" class="section">
+    <h2>Thư Viện Ảnh</h2>
+
+    <div class="gallery">
+
+        <img src="https://images.unsplash.com/photo-1560066984-138dadb4c035">
+        <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1">
+        <img src="https://images.unsplash.com/photo-1487412947147-5cebf100ffc2">
+        <img src="https://images.unsplash.com/photo-1515377905703-c4788e51af15">
+
+    </div>
+<footer>
+    HÌNH ẢNH THỰC TẾ KHÁCH HÀNG CỦA CHÚNG TÔI ĐÃ SỬ DỊCH VỤ TẠI LUXURY BEAUTY
+</section>
+
+<section id="price" class="section">
+    <h2>Bảng Giá</h2>
+
+    <table>
+
+        <tr>
+            <th>Dịch Vụ</th>
+            <th>Giá</th>
+        </tr>
+
+        <tr>
+            <td>Cắt Tóc</td>
+            <td>150.000đ</td>
+        </tr>
+
+        <tr>
+            <td>Nhuộm Tóc</td>
+            <td>500.000đ</td>
+        </tr>
+
+        <tr>
+            <td>Spa</td>
+            <td>300.000đ</td>
+        </tr>
+
+        <tr>
+            <td>Nail</td>
+            <td>250.000đ</td>
+        </tr>
+
+        <tr>
+            <td>Triệt lông</td>
+            <td>500.000đ</td>
+        </tr>
+
+    </table>
+</section>
+
+<section id="contact" class="section contact">
+
+    </form>
+<form><input id=n placeholder="Họ và tên"><input id=p placeholder="Số điện thoại"><input id=e placeholder="Nội Dung"><button type=button onclick="x()">Xuất Excel</button></form><script>function x(){let d=`<table><tr><th>Họ tên</th><th>SĐT</th><th>Email</th></tr><tr><td>${n.value}</td><td>${p.value}</td><td>${e.value}</td></tr></table>`;let a=document.createElement('a');a.href='data:application/vnd.ms-excel,'+encodeURIComponent(d);a.download='khachhang.xls';a.click()}</script>
+</section>
+
+<section id="contact">
+<footer>
+    <h2>LIÊN HỆ</h2>
+</footer>
+<footer>
+    <p> Địa chỉ: 123 Đường ABC</p>
+    <p> Hotline: 0123 456 789</p>
+    <p> Email: salon@gmail.com</p>
+</footer>
+</section>
+<footer>
+    © 2026 Luxury Beauty
+</footer>
+</body>
+</html>
